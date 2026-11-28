@@ -40,7 +40,7 @@ Direct, specific, first-person where it helps. Recruiter-readable. No hype adjec
 ## Brand commitments
 
 - Name: Dmitry Antonov
-- Headline: Senior Frontend Engineer | Vue.js • TypeScript • Design Systems | Real-Time Web Apps | iGaming
+- Headline: Senior Frontend / Product Engineer | Vue · React · TypeScript · NestJS | Real-Time Apps | iGaming
 - Location: Punta del Este, Maldonado, Uruguay
 - Email: quadret412@gmail.com
 - LinkedIn: https://www.linkedin.com/in/dmitry-antonov-web-developer

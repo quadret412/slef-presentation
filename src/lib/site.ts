@@ -34,12 +34,13 @@ export function getSiteUrl() {
 export const siteName = `${profile.name} - ${profile.title}`;
 
 export const seo = {
-  title: `${profile.name} | ${profile.title} · Vue 3, TypeScript, Design Systems`,
+  title: `${profile.name} | ${profile.title} · Vue, React, TypeScript, NestJS`,
   description: `${profile.title}. Vue 3, TypeScript, design systems, and real-time web apps. ${profile.lookingFor} ${profile.workMode}.`,
   shortDescription: profile.offer,
   keywords: [
     "Dmitry Antonov",
     "Senior Frontend Engineer",
+    "Product Engineer",
     "Vue 3",
     "Vue.js",
     "TypeScript",

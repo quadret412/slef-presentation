@@ -3,14 +3,30 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Dmitry Antonov - Senior Frontend Engineer</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600&display=swap"
-      rel="stylesheet"
-    />
+    <title>Dmitry Antonov - Senior Frontend / Product Engineer</title>
+    <meta name="author" content="Dmitry Antonov" />
     <style>
+      @font-face {
+        font-family: "Host Grotesk";
+        src: url("fonts/HostGrotesk-400.ttf") format("truetype");
+        font-weight: 400;
+        font-style: normal;
+        font-display: block;
+      }
+      @font-face {
+        font-family: "Host Grotesk";
+        src: url("fonts/HostGrotesk-500.ttf") format("truetype");
+        font-weight: 500;
+        font-style: normal;
+        font-display: block;
+      }
+      @font-face {
+        font-family: "Host Grotesk";
+        src: url("fonts/HostGrotesk-600.ttf") format("truetype");
+        font-weight: 600;
+        font-style: normal;
+        font-display: block;
+      }
       :root {
         --bg: #0b0a08;
         --paper: #f3eee6;
@@ -120,7 +136,6 @@
       h1 {
         font-size: 32px;
         font-weight: 600;
-        letter-spacing: -0.035em;
         line-height: 0.96;
       }
 
@@ -170,7 +185,6 @@
         display: block;
         font-size: 14px;
         font-weight: 600;
-        letter-spacing: -0.02em;
       }
 
       .metrics span {
@@ -182,11 +196,10 @@
       }
 
       h2 {
-        margin: 1.05rem 0 0.45rem;
+        margin: 0.85rem 0 0.35rem;
         color: var(--steel);
         font-size: 11px;
         font-weight: 600;
-        letter-spacing: 0.04em;
         text-transform: uppercase;
       }
 
@@ -201,7 +214,7 @@
       .job,
       .project {
         break-inside: avoid;
-        padding: 0.55rem 0 0.65rem;
+        padding: 0.4rem 0 0.45rem;
         border-top: 1px solid var(--line);
       }
 
@@ -213,22 +226,31 @@
 
       .job-head,
       .project {
-        display: grid;
-        grid-template-columns: 132px 1fr;
-        gap: 0.85rem;
+        display: block;
       }
 
       .when {
+        margin-top: 0.15rem;
         color: var(--muted);
         font-size: 11px;
         line-height: 1.4;
         font-variant-numeric: tabular-nums;
       }
 
+      .project > div:first-child {
+        display: flex;
+        align-items: baseline;
+        gap: 0.6rem;
+        flex-wrap: wrap;
+      }
+
+      .project > div:first-child .context {
+        margin-top: 0;
+      }
+
       h3 {
         font-size: 14px;
         font-weight: 600;
-        letter-spacing: -0.02em;
       }
 
       .company,
@@ -252,7 +274,6 @@
       }
 
       .job li {
-        position: relative;
         padding-left: 0.7rem;
         color: var(--ink);
         font-size: 11.75px;
@@ -265,10 +286,11 @@
 
       .job li::before {
         content: "";
-        position: absolute;
-        top: 0.62em;
-        left: 0;
+        display: inline-block;
         width: 0.35rem;
+        margin-left: -0.7rem;
+        margin-right: 0.35rem;
+        vertical-align: 0.3em;
         border-top: 1.5px solid var(--steel);
         print-color-adjust: exact;
         -webkit-print-color-adjust: exact;
@@ -281,17 +303,20 @@
       }
 
       .skills {
-        display: grid;
-        grid-template-columns: repeat(2, 1fr);
-        gap: 0.45rem 1.25rem;
+        display: block;
+      }
+
+      .skills > div {
+        margin-top: 0.2rem;
       }
 
       .skills h3 {
+        display: inline;
         font-size: 12px;
       }
 
       .skills p {
-        margin-top: 0.15rem;
+        display: inline;
         color: var(--muted);
         font-size: 11.5px;
         line-height: 1.4;
@@ -329,7 +354,7 @@
 
       @page {
         size: A4;
-        margin: 12mm 0 14mm;
+        margin: 12mm 0 10mm;
       }
 
       @page {
@@ -383,16 +408,7 @@
           grid-template-columns: repeat(5, minmax(0, 1fr));
         }
 
-        .job-head,
-        .project {
-          display: grid;
-          grid-template-columns: 132px 1fr;
-        }
 
-        .skills {
-          display: grid;
-          grid-template-columns: repeat(2, 1fr);
-        }
 
         a {
           text-decoration: none;
@@ -421,6 +437,10 @@
           -webkit-print-color-adjust: exact;
         }
       }
+
+      .nobr {
+        white-space: nowrap;
+      }
     </style>
   </head>
   <body>
@@ -438,75 +458,81 @@
             <div class="portrait"><img src="dmitry.jpg" alt="Dmitry Antonov, photographed in profile against coastal cliffs" /></div>
             <div class="identity">
               <h1>Dmitry Antonov</h1>
-              <p class="title">Senior Frontend Engineer · Vue.js · TypeScript · Design Systems · Real-Time Web Apps · iGaming</p>
+              <p class="title">Senior Frontend / Product Engineer | Vue · React · TypeScript · NestJS | Real-Time Apps | iGaming</p>
             </div>
           </div>
           <p class="offer">I own Vue 3 + TypeScript frontends for real-time, multi-brand products - architecture, design system, and the metrics after ship. Open to Senior Frontend and UI Platform roles. Remote.</p>
-          <p class="contacts"><span>Email <a href="mailto:quadret412@gmail.com">quadret412@gmail.com</a></span><span>LinkedIn <a href="https://www.linkedin.com/in/dmitry-antonov-web-developer">linkedin.com/in/dmitry-antonov-web-developer</a></span><span>GitHub <a href="https://github.com/quadret412">github.com/quadret412</a></span><span>Telegram <a href="https://t.me/quadret412">@quadret412</a></span></p>
+          <p class="contacts"><span>Email <a href="mailto:quadret412@gmail.com">quadret412@gmail.com</a></span><span>LinkedIn <a href="https://www.linkedin.com/in/dmitry-antonov-web-developer">linkedin.com/in/dmitry-antonov-web-developer</a></span><span>GitHub <a href="https://github.com/quadret412">github.com/quadret412</a></span><span>Telegram <a href="https://t.me/quadret412">@quadret412</a></span><span>Website <a href="https://quadret412.github.io/slef-presentation/">quadret412.github.io/slef-presentation</a></span></p>
         </header>
         <section class="metrics" aria-label="Highlights"><div><strong>6+ years</strong><span>Vue / TypeScript</span></div><div><strong>3 brands</strong><span>one Vue 3 codebase</span></div><div><strong>~30%</strong><span>smaller JS bundle</span></div><div><strong>2.0s to 1.5s</strong><span>Lighthouse load</span></div><div><strong>60 / 30 FPS</strong><span>desktop / mobile gameplay UI</span></div></section>
         <h2>About</h2>
-        <p class="about">I ship Vue, React, and TypeScript products end to end: spec, architecture, UI, tests, then the numbers. At Looptain that was one codebase for three live brands, a token-driven design system, and real-time gameplay plus wallet sync over WebSockets. I am now building Noxaren, a casino game platform: React player app, operator console, and the NestJS API behind them.</p>
+        <p class="about">I ship Vue, React, and TypeScript products end to end: spec, architecture, UI, tests, then the numbers. At Looptain that was one codebase for three live brands, a token-driven design system, and real-time gameplay plus wallet sync over WebSockets. I am now building Noxaren, a social casino platform: React player app, operator console, and the NestJS API behind them.</p>
         <p class="about">The work I care about is usually invisible in a GitHub sample. Animation pipelines that hold 60/30 FPS. A JavaScript bundle cut by about 30%. Lighthouse load from ~2.0s to ~1.5s. PostHog owned on the frontend - flags, experiments, offer timing - not bolted on after launch.</p>
         <p class="about">I use AI as leverage for research, scaffolding, refactoring, and first drafts, and I set up team AI workflows: Cursor rules, AGENTS.md, agent skills, and review hooks. Architecture and code review stay with me. I do not ship generated slop. If it goes out, I can defend every line.</p>
         <p class="about">At Looptain I worked with product, design, backend, QA, and data in a six-engineer team. Across previous teams I have hands-on people management experience: hiring, 1:1s with developers, and leading engineers day to day. Native Russian. English for speech, writing, and technical docs. Remote.</p>
-        <h2>Experience</h2>
+        <h2>Work Experience</h2>
         <section class="job"><div class="job-head">
-          <p class="when">Aug 2026 - Present<br />2 mo<br />Independent · Remote</p>
+          
           <div>
             <h3>Senior Frontend Engineer</h3>
             <p class="company">Noxaren</p>
-            <p class="summary">Building Noxaren, a casino game platform: player app, operator console, and the NestJS API. Virtual NOX only. The server settles every result.</p>
-            <ul><li>Built the React + TypeScript player app with four game modes (Crash, Plinko, Chicken, Tower), each with its own real-time rendering loop held at 60 FPS.</li><li>Real-time game and wallet state over Socket.IO with server-authoritative results; the client animates to the settled outcome (multiplier curve, physics landing, multiplayer cash-outs).</li><li>Theme tokens and brand assets so one frontend reskins without forking the game UI.</li><li>Shipped the operator console (React, MUI): users, risk alerts, bans, balance adjustments, per-game RTP, VIP, and retention on the same API.</li><li>pnpm workspaces + Turborepo monorepo: apps/api (NestJS) and apps/web (React + Vite) on shared internal packages (@repo/contracts, game-math, game-sim, provably-fair).</li><li>GitHub Actions CI/CD: lint, typecheck, and tests; Monte Carlo RTP verification over 1M samples; Prisma migrations checked on a fresh database; Docker image builds; automated SSH deploy to a Docker Compose VPS with a health check.</li><li>AI-assisted team workflow in the repo: AGENTS.md, 15 Cursor rules (platform core, API boundaries, game packages, new-game process, pre-commit review, memory leaks, performance), 30 skills, 4 custom subagents, and a preToolUse hook that guards agent edits. Shipped a "Verify with AI" provably-fair feature that builds an audit prompt from round data.</li></ul>
+<p class="when">Aug 2026 - Present | Independent · Remote</p>
+            <p class="summary">Built a full-stack social casino platform (React, NestJS, Socket.IO, monorepo, CI/CD with RTP checks). I owned architecture, task breakdown and code review; AI coding agents handled implementation under that review. Virtual NOX only, no deposits or withdrawals.</p>
+            <ul><li>Built the React + TypeScript player app with four game modes (Crash, Plinko, Chicken, Tower), each with its own real-time rendering loop held at 60 FPS.</li><li>Real-time game and wallet state over Socket.IO with server-authoritative results; the client animates to the settled outcome (multiplier curve, physics landing, multiplayer cash-outs).</li><li>Theme tokens and brand assets so one frontend reskins without forking the game UI.</li><li>Shipped the operator console (React, MUI): users, risk alerts, bans, balance adjustments, per-game RTP, VIP, and retention on the same API.</li><li>pnpm workspaces + Turborepo monorepo: apps/api (NestJS) and apps/web (React + Vite) on shared internal packages (@repo/contracts, game-math, game-sim, provably-fair).</li><li>GitHub Actions CI/CD: lint, typecheck, and tests; Monte Carlo RTP verification over 1M samples; Prisma migrations checked on a fresh database; Docker image builds; automated SSH deploy to a Docker Compose VPS with a health check.</li><li>AI-assisted team workflow in the repo: AGENTS.md, 15 Cursor rules (platform core, API boundaries, game packages, <span class="nobr">new-game</span> process, pre-commit review, memory leaks, performance), 30 skills, 4 custom subagents, and a preToolUse hook that guards agent edits. Shipped a "Verify with AI" provably-fair feature that builds an audit prompt from round data.</li></ul>
             <p class="tech">React 19 · TypeScript · Vite · Tailwind · TanStack Query · Socket.IO · MUI · NestJS</p>
             <p class="tech">Live: <a href="https://noxaren.com/crash">noxaren.com/crash</a> · <a href="https://noxaren.com/plinko">noxaren.com/plinko</a> · <a href="https://noxaren.com/chicken">noxaren.com/chicken</a> · <a href="https://noxaren.com/tower">noxaren.com/tower</a></p>
           </div>
         </div></section>
         <section class="job"><div class="job-head">
-          <p class="when">May 2024 - Oct 2026<br />2 yr 5 mo<br />Remote</p>
+          
           <div>
             <h3>Senior Frontend Developer</h3>
             <p class="company">Looptain.Limited</p>
+<p class="when">May 2024 - Oct 2026 | 2 yr 5 mo | Remote</p>
             <p class="summary">Owned the Vue 3 + TypeScript frontend for a real-time web platform: architecture, design system, gameplay UI, wallet, and product analytics. Spec → ship → metrics with product, design, backend, QA, and data.</p>
             <ul><li>Built and maintained core real-time surfaces (real-time case opening, roulette, case battles, miner) over WebSockets, with game and wallet state synced with the backend for several hundred concurrent users.</li><li>Owned the V2 UI platform: 50+ reusable components, Storybook, Figma design tokens; one codebase serving 3 production brands.</li><li>Cut JS bundle ~30% (Vite analyzer: code splitting, deps, build config) and Lighthouse load ~2.0s → ~1.5s (lazy routes, asset delivery, render strategy).</li><li>Engineered animation pipelines that hold 60/30 FPS on case-opening and gameplay UI, including Spine animations at 60 FPS on mobile (render + DOM budgets).</li><li>Designed wallet and transaction UI synced with backend over REST and WebSockets.</li><li>Owned frontend PostHog: SDK, identify, feature flags, experiments, session replay, surveys; offer-modal targeting with backend and product.</li><li>Code review and architecture guidance in a 6-engineer team; Vitest/Jest and Playwright on gameplay and money paths.</li><li>Set up AI-assisted workflows for the team, committed to the repo: AGENTS.md, CLAUDE.md, .cursorrules, and 11 Cursor rules (commit format, pre-commit code review, memory-leak review, test-coverage gate, multi-brand workflow, UI rules), plus pinned GSAP agent skills.</li></ul>
             <p class="tech">Vue 3 · TypeScript · Pinia · Vite · Tailwind · WebSockets · Storybook · PostHog · Playwright</p>
           </div>
         </div></section>
         <section class="job"><div class="job-head">
-          <p class="when">Aug 2022 - Apr 2024<br />1 yr 9 mo<br />Remote</p>
+          
           <div>
             <h3>Freelance Frontend Developer / Independent Projects</h3>
             <p class="company">Self-employed</p>
+<p class="when">Aug 2022 - Apr 2024 | 1 yr 9 mo | Remote</p>
             <p class="summary">Freelance frontend work and own projects between full-time roles.</p>
             <ul><li>Freelance Vue, Nuxt, and React work for small clients: feature development, refactors, and performance fixes.</li><li>Built a multilingual Nuxt SSR blog from scratch with its own publishing admin, Tailwind UI, and SEO setup (under NDA).</li><li>Own projects to deepen fullstack skills: Node.js / NestJS APIs and real-time features with Socket.IO.</li></ul>
             <p class="tech">Vue 3 · Nuxt.js · SSR · React · Tailwind · Node.js · NestJS</p>
           </div>
         </div></section>
         <section class="job"><div class="job-head">
-          <p class="when">Sep 2021 - Jul 2022<br />11 mo<br />Türkiye · Remote</p>
+          
           <div>
             <h3>Middle+ Frontend Developer</h3>
             <p class="company">Insider</p>
+<p class="when">Sep 2021 - Jul 2022 | 11 mo | Türkiye · Remote</p>
             <p class="summary">Customer-engagement and marketing automation platform used by global enterprise clients.</p>
             <ul><li>Shipped complex Vue.js and vanilla JavaScript UI integrated with PHP and Go APIs.</li><li>Designed and published internal NPM packages reused across multiple frontend projects.</li><li>Contributed to frontend architecture and component standards with backend and product.</li></ul>
             <p class="tech">Vue.js · JavaScript · NPM · REST · PHP · Go</p>
           </div>
         </div></section>
         <section class="job"><div class="job-head">
-          <p class="when">Dec 2020 - Dec 2021<br />1 yr 1 mo · overlap: project handover<br />Moscow · Remote</p>
+          
           <div>
             <h3>Middle Frontend Developer</h3>
             <p class="company">Unicode</p>
+<p class="when">Dec 2020 - Dec 2021 | 1 yr 1 mo · overlap: project handover | Moscow · Remote</p>
             <p class="summary">Visual website constructor - a Tilda-style site builder for user-generated pages.</p>
             <ul><li>Built and maintained the Vue.js editor and site-rendering UI: layout, blocks, preview, and publish.</li><li>Integrated frontend with Python APIs for save/load, assets, and publish.</li><li>Improved desktop and mobile performance of the constructor and the generated sites.</li><li>Automated tests with Jest on critical editor and publish paths.</li><li>Mentored junior developers and reviewed PRs with design and backend.</li></ul>
             <p class="tech">Vue.js · JavaScript · Jest · REST · Python</p>
           </div>
         </div></section>
         <section class="job"><div class="job-head">
-          <p class="when">Dec 2019 - Jan 2021<br />1 yr 2 mo<br />Poland</p>
+          
           <div>
             <h3>Frontend Developer</h3>
             <p class="company">SEDEMO Trading and Investments</p>
+<p class="when">Dec 2019 - Jan 2021 | 1 yr 2 mo | Poland</p>
             <p class="summary">Real-time gaming / case-opening platform - the same product class as the later roles.</p>
             <ul><li>Built responsive Vue.js and Nuxt.js UI for case-opening flows and related game surfaces.</li><li>Integrated frontend with PHP APIs for catalog, open/result, and user state.</li><li>Improved performance and layout across desktop and mobile in production.</li></ul>
             <p class="tech">Vue.js · Nuxt.js · JavaScript · SCSS · REST · PHP</p>
@@ -515,7 +541,7 @@
         <h2>Selected work</h2>
         <div class="projects">
           <article class="project"><div><h3>Noxaren</h3><p class="context">Independent · Aug 2026–present</p></div>
-            <div><p>Casino game platform: React player app, operator console, and a NestJS API. Virtual NOX only.</p><p>Four game modes with real-time rendering at 60 FPS, animated to server-authoritative results over Socket.IO; theme tokens for reskins. Admin covers users, risk, bans, RTP, VIP, and retention.</p><p class="tech">React 19 · TypeScript · Vite · Tailwind · Socket.IO · MUI</p></div></article>
+            <div><p>Social casino platform: React player app, operator console, and a NestJS API. Virtual NOX only, no deposits or withdrawals.</p><p>Four game modes with real-time rendering at 60 FPS, animated to server-authoritative results over Socket.IO; theme tokens for reskins. Admin covers users, risk, bans, RTP, VIP, and retention.</p><p class="tech">React 19 · TypeScript · Vite · Tailwind · Socket.IO · MUI</p></div></article>
           <article class="project"><div><h3>Ugu</h3><p class="context">Independent · own product</p></div>
             <div><p>Bedtime-tales Telegram bot and React PWA with a web cabinet.</p><p>ElevenLabs TTS (eleven_v3) in production; OpenAI GPT-4o tale generation and Whisper STT integrated in code. Docker Compose on a Hetzner VPS behind Caddy (HTTPS), deployed by GitHub Actions.</p><p class="tech">FastAPI · PostgreSQL · Redis · React PWA · ElevenLabs · OpenAI API · Docker</p></div></article>
           <article class="project"><div><h3>Multi-brand real-time platform</h3><p class="context">Looptain · 2024–2026</p></div>
@@ -527,14 +553,14 @@
           <article class="project"><div><h3>Visual site constructor</h3><p class="context">Unicode · 2020–2021</p></div>
             <div><p>Editor and renderer for user-generated sites: layout, blocks, preview, publish.</p><p>Python API integration for structure and assets. Jest coverage on editor and publish. Mentored juniors on the same codebase.</p><p class="tech">Vue.js · Jest · Python APIs</p></div></article>
         </div>
-        <h2>Stack</h2>
+        <h2>Skills</h2>
         <div class="skills">
-          <div><h3>Interface</h3><p>Vue 3 · Nuxt.js · React · TypeScript · JavaScript · Pinia · TanStack Query · SSR · i18n · PWA · MUI</p></div>
-          <div><h3>Systems</h3><p>Design systems · Storybook · Figma tokens · Tailwind CSS · SCSS · Component architecture</p></div>
-          <div><h3>Realtime &amp; data</h3><p>Node.js · NestJS · Socket.IO · WebSockets · REST · PostHog · Feature flags · Wallet / payments UI</p></div>
-          <div><h3>Quality</h3><p>Vitest · Jest · Playwright · Vite · Webpack · GSAP · Git · CI/CD</p></div>
-          <div><h3>AI-assisted engineering</h3><p>Cursor rules · AGENTS.md / CLAUDE.md · Agent skills &amp; subagents · Agent hooks · ElevenLabs / OpenAI APIs</p></div>
-          <div><h3>Delivery &amp; infra</h3><p>pnpm workspaces · Turborepo · GitHub Actions · Docker / Compose · Caddy · Hetzner VPS · Vercel</p></div>
+          <div><h3>Interface</h3> <p>Vue 3 · Nuxt.js · React · TypeScript · JavaScript · Pinia · TanStack Query · SSR · i18n · PWA · MUI</p></div>
+          <div><h3>Systems</h3> <p>Design systems · Storybook · Figma tokens · Tailwind CSS · SCSS · Component architecture</p></div>
+          <div><h3>Realtime &amp; data</h3> <p>Node.js · NestJS · Socket.IO · WebSockets · REST · PostHog · Feature flags · Wallet / payments UI</p></div>
+          <div><h3>Quality</h3> <p>Vitest · Jest · Playwright · Vite · Webpack · GSAP · Git · CI/CD</p></div>
+          <div><h3>AI-assisted engineering</h3> <p>Cursor rules · AGENTS.md / CLAUDE.md · Agent skills &amp; subagents · Agent hooks · ElevenLabs / OpenAI APIs</p></div>
+          <div><h3>Delivery &amp; infra</h3> <p>pnpm workspaces · Turborepo · GitHub Actions · Docker / Compose · Caddy · Hetzner VPS · Vercel</p></div>
         </div>
       </article>
     </div>

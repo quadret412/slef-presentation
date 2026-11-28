@@ -1,9 +1,9 @@
 export const profile = {
   name: "Dmitry Antonov",
   shortName: "DA",
-  title: "Senior Frontend Engineer",
+  title: "Senior Frontend / Product Engineer",
   headline:
-    "Vue.js · TypeScript · Design Systems · Real-Time Web Apps · iGaming",
+    "Vue · React · TypeScript · NestJS · Real-Time Apps · iGaming",
   workMode: "Remote",
   years: "6+",
   email: "quadret412@gmail.com",
@@ -19,7 +19,7 @@ export const profile = {
     "I own Vue 3 + TypeScript frontends for real-time, multi-brand products - architecture, design system, and the metrics after ship.",
   lookingFor: "Open to Senior Frontend and UI Platform roles.",
   about: [
-    "I ship Vue, React, and TypeScript products end to end: spec, architecture, UI, tests, then the numbers. At Looptain that was one codebase for three live brands, a token-driven design system, and real-time gameplay plus wallet sync over WebSockets. I am now building Noxaren, a casino game platform: React player app, operator console, and the NestJS API behind them.",
+    "I ship Vue, React, and TypeScript products end to end: spec, architecture, UI, tests, then the numbers. At Looptain that was one codebase for three live brands, a token-driven design system, and real-time gameplay plus wallet sync over WebSockets. I am now building Noxaren, a social casino platform: React player app, operator console, and the NestJS API behind them.",
     "The work I care about is usually invisible in a GitHub sample. Animation pipelines that hold 60/30 FPS. A JavaScript bundle cut by about 30%. Lighthouse load from ~2.0s to ~1.5s. PostHog owned on the frontend - flags, experiments, offer timing - not bolted on after launch.",
     "I use AI as leverage for research, scaffolding, refactoring, and first drafts, and I set up team AI workflows: Cursor rules, AGENTS.md, agent skills, and review hooks. Architecture and code review stay with me. I do not ship generated slop. If it goes out, I can defend every line.",
     "At Looptain I worked with product, design, backend, QA, and data in a six-engineer team. Across previous teams I have hands-on people management experience: hiring, 1:1s with developers, and leading engineers day to day. Native Russian. English for speech, writing, and technical docs. Remote.",
@@ -33,7 +33,7 @@ export const profile = {
       duration: "2 mo",
       place: "Independent · Remote",
       summary:
-        "Building Noxaren, a casino game platform: player app, operator console, and the NestJS API. Virtual NOX only. The server settles every result.",
+        "Built a full-stack social casino platform (React, NestJS, Socket.IO, monorepo, CI/CD with RTP checks). I owned architecture, task breakdown and code review; AI coding agents handled implementation under that review. Virtual NOX only, no deposits or withdrawals.",
       bullets: [
         "Built the React + TypeScript player app with four game modes (Crash, Plinko, Chicken, Tower), each with its own real-time rendering loop held at 60 FPS.",
         "Real-time game and wallet state over Socket.IO with server-authoritative results; the client animates to the settled outcome (multiplier curve, physics landing, multiplayer cash-outs).",
@@ -157,7 +157,7 @@ export const profile = {
       name: "Noxaren",
       context: "Independent · Aug 2026–present",
       oneLiner:
-        "Casino game platform: React player app, operator console, and a NestJS API. Virtual NOX only.",
+        "Social casino platform: React player app, operator console, and a NestJS API. Virtual NOX only, no deposits or withdrawals.",
       outcome:
         "Four game modes with real-time rendering at 60 FPS, animated to server-authoritative results over Socket.IO; theme tokens for reskins. Admin covers users, risk, bans, RTP, VIP, and retention.",
       stack: ["React 19", "TypeScript", "Vite", "Tailwind", "Socket.IO", "MUI"],
